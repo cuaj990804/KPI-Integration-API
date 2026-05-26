@@ -1,0 +1,6 @@
+@KpisUpdateApi_HostAddress = http://localhost:5230
+
+GET {{KpisUpdateApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
